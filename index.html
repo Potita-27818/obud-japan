@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>obud | ウェルネス予約プラットフォーム</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div class="app">
+
+  <!-- ══════════════════════════════════════════
+       HEADER
+  ══════════════════════════════════════════ -->
+  <header class="header">
+    <a class="header__logo" href="#">obud</a>
+    <div class="header__icons">
+      <button class="header__icon-btn" aria-label="通知">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+          <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+        </svg>
+      </button>
+      <button class="header__icon-btn" aria-label="検索">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"/>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ══════════════════════════════════════════
+         HERO CAROUSEL
+    ══════════════════════════════════════════ -->
+    <section class="hero" aria-label="キャンペーンバナー">
+      <div class="hero__track">
+
+        <!-- Slide 1 -->
+        <div class="hero__slide">
+          <img src="https://picsum.photos/seed/yoga-jp1/780/400" alt="ウェルネスフェスティバル" />
+          <div class="hero__overlay">
+            <span class="hero__badge">フェスティバル</span>
+            <p class="hero__title">今日、ウェルネスを。</p>
+            <p class="hero__sub">あなたの街のウェルネスフェスティバル</p>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="hero__slide">
+          <img src="https://picsum.photos/seed/pilates-jp2/780/400" alt="Obudパス" />
+          <div class="hero__overlay">
+            <span class="hero__badge">Obudパス</span>
+            <p class="hero__title">様々なエクササイズを<br>1つのパスで！</p>
+            <p class="hero__sub">新規会員登録で¥500クーポンプレゼント</p>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="hero__slide">
+          <img src="https://picsum.photos/seed/fitness-jp3/780/400" alt="スペシャルコラボ" />
+          <div class="hero__overlay">
+            <span class="hero__badge">コラボイベント</span>
+            <p class="hero__title">obud × WellBrand<br>特別キャンペーン</p>
+            <p class="hero__sub">今だけ！限定ウェルネスクラス</p>
+          </div>
+        </div>
+
+      </div>
+      <div class="hero__dots" aria-hidden="true">
+        <button class="hero__dot active"></button>
+        <button class="hero__dot"></button>
+        <button class="hero__dot"></button>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         CATEGORY ICONS
+    ══════════════════════════════════════════ -->
+    <nav class="categories" aria-label="カテゴリ">
+      <div class="categories__scroll">
+
+        <a class="cat-item" href="#">
+          <div class="cat-item__icon" style="background:#1a1a1a;">
+            <img src="https://picsum.photos/seed/pass-icon/100/100" alt="Obudパス" />
+            <span class="cat-item__badge">1つのパスで</span>
+          </div>
+          <span class="cat-item__label">Obudパス</span>
+        </a>
+
+        <a class="cat-item" href="#">
+          <div class="cat-item__icon" style="background:#e8f5e9;">
+            <img src="https://picsum.photos/seed/tokyo-pass/100/100" alt="東京パス" />
+          </div>
+          <span class="cat-item__label">東京パス</span>
+        </a>
+
+        <a class="cat-item" href="#">
+          <div class="cat-item__icon" style="background:#fff3e0;">
+            <img src="https://picsum.photos/seed/hyrox-jp/100/100" alt="ハイロックス" />
+          </div>
+          <span class="cat-item__label">ハイロックス</span>
+        </a>
+
+        <a class="cat-item" href="#">
+          <div class="cat-item__icon" style="background:#fce4ec;">
+            <img src="https://picsum.photos/seed/yoga-icon/100/100" alt="ヨガ" />
+          </div>
+          <span class="cat-item__label">ヨガ</span>
+        </a>
+
+        <a class="cat-item" href="#">
+          <div class="cat-item__icon" style="background:#e3f2fd;">
+            <img src="https://picsum.photos/seed/pilates-icon/100/100" alt="ピラティス" />
+          </div>
+          <span class="cat-item__label">ピラティス</span>
+        </a>
+
+        <a class="cat-item" href="#">
+          <div class="cat-item__icon" style="background:#f3e5f5;">
+            <img src="https://picsum.photos/seed/barre-icon/100/100" alt="バレエ" />
+          </div>
+          <span class="cat-item__label">バレエ</span>
+        </a>
+
+        <a class="cat-item" href="#">
+          <div class="cat-item__icon" style="background:#f5f5f5; font-size:20px;">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#888" stroke-width="2"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+          </div>
+          <span class="cat-item__label">その他</span>
+        </a>
+
+      </div>
+    </nav>
+
+    <!-- ══════════════════════════════════════════
+         WELLNESS FESTIVAL
+    ══════════════════════════════════════════ -->
+    <section class="section" aria-labelledby="festival-title">
+      <div class="section__head">
+        <div class="section__titles">
+          <h2 class="section__title" id="festival-title">ウェルネスフェスティバル</h2>
+          <p class="section__sub">みんなのウェルネスフェスティバルへ参加しよう</p>
+        </div>
+        <a class="section__view-all" href="#">
+          もっと見る
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+
+      <div class="h-scroll">
+
+        <article class="event-card">
+          <div class="event-card__img-wrap">
+            <img src="https://picsum.photos/seed/fest1-jp/420/300" alt="WELLNESS TOKYO" loading="lazy" />
+            <span class="event-card__type-badge">フェスティバル</span>
+          </div>
+          <div class="event-card__body">
+            <p class="event-card__category">フェスティバル</p>
+            <p class="event-card__name">WELLNESS TOKYO 2025</p>
+            <p class="event-card__location">渋谷区・東京</p>
+            <p class="event-card__desc">東京を代表するウェルネスイベント。ヨガ、瞑想、栄養など全てを一か所で体験。</p>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <div class="event-card__img-wrap">
+            <img src="https://picsum.photos/seed/fest2-jp/420/300" alt="OSAKA WELLNESS LAND" loading="lazy" />
+            <span class="event-card__type-badge">フェスティバル</span>
+          </div>
+          <div class="event-card__body">
+            <p class="event-card__category">フェスティバル</p>
+            <p class="event-card__name">OSAKA WELLNESS LAND</p>
+            <p class="event-card__location">北区・大阪</p>
+            <p class="event-card__desc">大阪初のウェルネス体験型フェスティバル。自然と健康が融合した空間。</p>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <div class="event-card__img-wrap">
+            <img src="https://picsum.photos/seed/fest3-jp/420/300" alt="SOUNDS OF WELLNESS" loading="lazy" />
+            <span class="event-card__type-badge">ヨガ・フェス</span>
+          </div>
+          <div class="event-card__body">
+            <p class="event-card__category">ヨガ・フェスティバル</p>
+            <p class="event-card__name">SOUNDS OF WELLNESS</p>
+            <p class="event-card__location">港区・東京</p>
+            <p class="event-card__desc">音楽とヨガが融合する夜の特別イベント。リラックスと感動を体験しよう。</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         COLLAB EVENT
+    ══════════════════════════════════════════ -->
+    <section class="section collab-section" aria-labelledby="collab-title">
+      <div class="section__head">
+        <div class="section__titles">
+          <h2 class="section__title" id="collab-title">obud × WellBrand 特典イベント</h2>
+          <p class="section__sub">Inner Balance Day スペシャルウェルネスクラス</p>
+        </div>
+        <a class="section__view-all" href="#">
+          もっと見る
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+
+      <div class="h-scroll">
+
+        <article class="event-card">
+          <div class="event-card__img-wrap">
+            <img src="https://picsum.photos/seed/collab1-jp/420/300" alt="BodyBalance Studio" loading="lazy" />
+            <span class="event-card__type-badge event-card__type-badge--collab">WellBrand × obud</span>
+          </div>
+          <div class="event-card__body">
+            <p class="event-card__category">BodyBalance Studio</p>
+            <p class="event-card__name">インナー ボディ ピラティス スペシャル</p>
+            <p class="event-card__location">港区・東京</p>
+            <p class="event-card__desc">¥3,000 &nbsp;&nbsp; 06.20(金) 19:30 &gt;</p>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <div class="event-card__img-wrap">
+            <img src="https://picsum.photos/seed/collab2-jp/420/300" alt="Relax Studio" loading="lazy" />
+            <span class="event-card__type-badge event-card__type-badge--collab">WellBrand × obud</span>
+          </div>
+          <div class="event-card__body">
+            <p class="event-card__category">Relax Studio</p>
+            <p class="event-card__name">スリム＆リラックス ヨガ</p>
+            <p class="event-card__location">新宿区・東京</p>
+            <p class="event-card__desc">¥3,000 &nbsp;&nbsp; 06.20(金) 20:00 &gt;</p>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <div class="event-card__img-wrap">
+            <img src="https://picsum.photos/seed/collab3-jp/420/300" alt="Hatha Yoga Osaka" loading="lazy" />
+            <span class="event-card__type-badge event-card__type-badge--collab">WellBrand × obud</span>
+          </div>
+          <div class="event-card__body">
+            <p class="event-card__category">SunRise Yoga</p>
+            <p class="event-card__name">ハタヨガ スペシャルクラス</p>
+            <p class="event-card__location">北区・大阪</p>
+            <p class="event-card__desc">¥3,500 &nbsp;&nbsp; 06.21(土) 10:00 &gt;</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         OBUD'S PICK  (with region tabs)
+    ══════════════════════════════════════════ -->
+    <section class="section" aria-labelledby="pick-title">
+      <div class="section__head">
+        <div class="section__titles">
+          <h2 class="section__title" id="pick-title">Obud's Pick</h2>
+          <p class="section__sub">obudがキュレーションしたおすすめスペース</p>
+        </div>
+        <a class="section__view-all" href="#">
+          もっと見る
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+
+      <div class="region-tabs">
+        <button class="region-tab active">東京</button>
+        <button class="region-tab">神奈川</button>
+        <button class="region-tab">大阪</button>
+        <button class="region-tab">名古屋</button>
+        <button class="region-tab">福岡</button>
+      </div>
+
+      <!-- 東京 -->
+      <div class="region-cards h-scroll active">
+        <article class="studio-card">
+          <div class="studio-card__img-wrap">
+            <img src="https://picsum.photos/seed/tokyo1/400/280" alt="サンフラワーヨガ" loading="lazy" />
+          </div>
+          <div class="studio-card__body">
+            <p class="studio-card__category">ヨガ</p>
+            <p class="studio-card__name">サンフラワーヨガ 渋谷</p>
+            <div class="studio-card__stars">
+              <span class="studio-card__star-icon">★</span>
+              <span class="studio-card__rating">5.0</span>
+            </div>
+            <p class="studio-card__location">渋谷区・東京</p>
+            <p class="studio-card__desc">自然光あふれるスタジオで森林ヨガを体験。グループアライメントクラス。</p>
+          </div>
+        </article>
+        <article class="studio-card">
+          <div class="studio-card__img-wrap">
+            <img src="https://picsum.photos/seed/tokyo2/400/280" alt="オムライフ アーヤ" loading="lazy" />
+          </div>
+          <div class="studio-card__body">
+            <p class="studio-card__category">ヨガ・ピラティス</p>
+            <p class="studio-card__name">オムライフ アーヤ</p>
+            <div class="studio-card__stars">
+              <span class="studio-card__star-icon">★</span>
+              <span class="studio-card__rating">5.0</span>
+            </div>
+            <p class="studio-card__location">豊島区・東京</p>
+            <p class="studio-card__desc">アナトミカルアプローチによる本格ヨガ＆ピラティス。少人数制クラス。</p>
+          </div>
+        </article>
+        <article class="studio-card">
+          <div class="studio-card__img-wrap">
+            <img src="https://picsum.photos/seed/tokyo3/400/280" alt="ピラティーク" loading="lazy" />
+          </div>
+          <div class="studio-card__body">
+            <p class="studio-card__category">ピラティス</p>
+            <p class="studio-card__name">ピラティーク 原宿</p>
+            <div class="studio-card__stars">
+              <span class="studio-card__star-icon">★</span>
+              <span class="studio-card__rating">5.0</span>
+            </div>
+            <p class="studio-card__location">渋谷区・東京</p>
+            <p class="studio-card__desc">解剖学に基づくブティックピラティス。丁寧な個別指導が特徴。</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- 神奈川 -->
+      <div class="region-cards h-scroll">
+        <article class="studio-card">
+          <div class="studio-card__img-wrap">
+            <img src="https://picsum.photos/seed/kana1/400/280" alt="ヨガスタジオ横浜" loading="lazy" />
+          </div>
+          <div class="studio-card__body">
+            <p class="studio-card__category">ヨガ</p>
+            <p class="studio-card__name">ヨガスタジオ横浜 元町</p>
+            <div class="studio-card__stars">
+              <span class="studio-card__star-icon">★</span>
+              <span class="studio-card__rating">4.9</span>
+            </div>
+            <p class="studio-card__location">中区・横浜市</p>
+            <p class="studio-card__desc">港が見えるスタジオで心地よいヨガ体験。初心者から上級者まで対応。</p>
+          </div>
+        </article>
+        <article class="studio-card">
+          <div class="studio-card__img-wrap">
+            <img src="https://picsum.photos/seed/kana2/400/280" alt="ピラティスラボ 鎌倉" loading="lazy" />
+          </div>
+          <div class="studio-card__body">
+            <p class="studio-card__category">ピラティス</p>
+            <p class="studio-card__name">ピラティスラボ 鎌倉</p>
+            <div class="studio-card__stars">
+              <span class="studio-card__star-icon">★</span>
+              <span class="studio-card__rating">5.0</span>
+            </div>
+            <p class="studio-card__location">鎌倉市・神奈川</p>
+            <p class="studio-card__desc">自然豊かな鎌倉の古民家スタジオ。週末のリトリートにも最適。</p>
+          </div>
+        </article>
+        <article class="studio-card">
+          <div class="studio-card__img-wrap">
+            <img src="https://picsum.photos/seed/kana3/400/280" alt="バレエフィット 川崎" loading="lazy" />
+          </div>
+          <div class="studio-card__body">
+            <p class="studio-card__category">バレエ</p>
+            <p class="studio-card__name">バレエフィット 川崎</p>
+            <div class="studio-card__stars">
+              <span class="studio-card__star-icon">★</span>
+              <span class="studio-card__rating">4.8</span>
+            </div>
+            <p class="studio-card__location">川崎区・川崎市</p>
+            <p class="studio-card__desc">バレエの動きをベースにしたバレエフィット。優雅に体を引き締めよう。</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- 大阪 -->
+      <div class="region-cards h-scroll">
+        <article class="studio-card">
+          <div class="studio-card__img-wrap">
+            <img src="https://picsum.photos/seed/osaka1/400/280" alt="ヨガ大阪 梅田" loading="lazy" />
+          </div>
+          <div class="studio-card__body">
+            <p class="studio-card__category">ヨガ</p>
+            <p class="studio-card__name">ヨガ大阪 梅田</p>
+            <div class="studio-card__stars">
+              <span class="studio-card__star-icon">★</span>
+              <span class="studio-card__rating">4.9</span>
+            </div>
+            <p class="studio-card__location">北区・大阪市</p>
+            <p class="studio-card__desc">梅田駅直結の便利なロケーション。仕事帰りに通いやすい夜クラスも充実。</p>
+          </div>
+        </article>
+        <article class="studio-card">
+          <div class="studio-card__img-wrap">
+            <img src="https://picsum.photos/seed/osaka2/400/280" alt="なんばピラティス" loading="lazy" />
+          </div>
+          <div class="studio-card__body">
+            <p class="studio-card__category">ピラティス</p>
+            <p class="studio-card__name">なんばピラティス</p>
+            <div class="studio-card__stars">
+              <span class="studio-card__star-icon">★</span>
+              <span class="studio-card__rating">5.0</span>
+            </div>
+            <p class="studio-card__location">中央区・大阪市</p>
+            <p class="studio-card__desc">リフォーマーピラティス専門スタジオ。体の深部まで効果的にアプローチ。</p>
+          </div>
+        </article>
+        <article class="studio-card">
+          <div class="studio-card__img-wrap">
+            <img src="https://picsum.photos/seed/osaka3/400/280" alt="クロスフィット心斎橋" loading="lazy" />
+          </div>
+          <div class="studio-card__body">
+            <p class="studio-card__category">クロスフィット</p>
+            <p class="studio-card__name">クロスフィット 心斎橋</p>
+            <div class="studio-card__stars">
+              <span class="studio-card__star-icon">★</span>
+              <span class="studio-card__rating">4.7</span>
+            </div>
+            <p class="studio-card__location">中央区・大阪市</p>
+            <p class="studio-card__desc">本格クロスフィットジム。全レベル対応のコーチングプログラム。</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- 名古屋 -->
+      <div class="region-cards h-scroll">
+        <article class="studio-card">
+          <div class="studio-card__img-wrap">
+            <img src="https://picsum.photos/seed/nagoya1/400/280" alt="ナゴヤヨガ 栄" loading="lazy" />
+          </div>
+          <div class="studio-card__body">
+            <p class="studio-card__category">ヨガ</p>
+            <p class="studio-card__name">ナゴヤヨガ 栄</p>
+            <div class="studio-card__stars">
+              <span class="studio-card__star-icon">★</span>
+              <span class="studio-card__rating">4.8</span>
+            </div>
+            <p class="studio-card__location">中区・名古屋市</p>
+            <p class="studio-card__desc">栄の中心地にある落ち着いたヨガスタジオ。全クラス少人数制。</p>
+          </div>
+        </article>
+        <article class="studio-card">
+          <div class="studio-card__img-wrap">
+            <img src="https://picsum.photos/seed/nagoya2/400/280" alt="ピラティス名古屋" loading="lazy" />
+          </div>
+          <div class="studio-card__body">
+            <p class="studio-card__category">ピラティス</p>
+            <p class="studio-card__name">ピラティス名古屋 金山</p>
+            <div class="studio-card__stars">
+              <span class="studio-card__star-icon">★</span>
+              <span class="studio-card__rating">5.0</span>
+            </div>
+            <p class="studio-card__location">熱田区・名古屋市</p>
+            <p class="studio-card__desc">マシンピラティスで体幹を強化。姿勢改善に効果的なプログラム。</p>
+          </div>
+        </article>
+        <article class="studio-card">
+          <div class="studio-card__img-wrap">
+            <img src="https://picsum.photos/seed/nagoya3/400/280" alt="バレエ名古屋" loading="lazy" />
+          </div>
+          <div class="studio-card__body">
+            <p class="studio-card__category">バレエ・ヨガ</p>
+            <p class="studio-card__name">バレエ＆ヨガ NAGOYA</p>
+            <div class="studio-card__stars">
+              <span class="studio-card__star-icon">★</span>
+              <span class="studio-card__rating">4.9</span>
+            </div>
+            <p class="studio-card__location">千種区・名古屋市</p>
+            <p class="studio-card__desc">バレエとヨガを融合させたユニークなウェルネスプログラム。</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- 福岡 -->
+      <div class="region-cards h-scroll">
+        <article class="studio-card">
+          <div class="studio-card__img-wrap">
+            <img src="https://picsum.photos/seed/fukuoka1/400/280" alt="福岡ヨガ 天神" loading="lazy" />
+          </div>
+          <div class="studio-card__body">
+            <p class="studio-card__category">ヨガ</p>
+            <p class="studio-card__name">福岡ヨガ 天神</p>
+            <div class="studio-card__stars">
+              <span class="studio-card__star-icon">★</span>
+              <span class="studio-card__rating">5.0</span>
+            </div>
+            <p class="studio-card__location">中央区・福岡市</p>
+            <p class="studio-card__desc">天神の中心部で気軽に通えるヨガスタジオ。朝・昼・夜クラスあり。</p>
+          </div>
+        </article>
+        <article class="studio-card">
+          <div class="studio-card__img-wrap">
+            <img src="https://picsum.photos/seed/fukuoka2/400/280" alt="ハカタピラティス" loading="lazy" />
+          </div>
+          <div class="studio-card__body">
+            <p class="studio-card__category">ピラティス</p>
+            <p class="studio-card__name">ハカタピラティス</p>
+            <div class="studio-card__stars">
+              <span class="studio-card__star-icon">★</span>
+              <span class="studio-card__rating">4.9</span>
+            </div>
+            <p class="studio-card__location">博多区・福岡市</p>
+            <p class="studio-card__desc">博多駅から徒歩3分。グループ＆プライベートレッスン対応。</p>
+          </div>
+        </article>
+        <article class="studio-card">
+          <div class="studio-card__img-wrap">
+            <img src="https://picsum.photos/seed/fukuoka3/400/280" alt="バレエフィット福岡" loading="lazy" />
+          </div>
+          <div class="studio-card__body">
+            <p class="studio-card__category">バレエ・フィットネス</p>
+            <p class="studio-card__name">バレエフィット 大名</p>
+            <div class="studio-card__stars">
+              <span class="studio-card__star-icon">★</span>
+              <span class="studio-card__rating">4.8</span>
+            </div>
+            <p class="studio-card__location">中央区・福岡市</p>
+            <p class="studio-card__desc">大名のおしゃれな空間でバレエフィットを楽しもう。女性に人気。</p>
+          </div>
+        </article>
+      </div>
+
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         HOT 10
+    ══════════════════════════════════════════ -->
+    <section class="section" aria-labelledby="hot-title">
+      <div class="section__head">
+        <div class="section__titles">
+          <h2 class="section__title" id="hot-title">今週のHOT 10</h2>
+          <p class="section__sub">人気急上昇中のスペースを発見</p>
+        </div>
+        <div class="region-tabs" style="padding:0; border:none;">
+          <button class="region-tab active" style="font-size:12px; padding:4px 10px;">東京</button>
+          <button class="region-tab" style="font-size:12px; padding:4px 10px;">大阪</button>
+        </div>
+      </div>
+
+      <ol class="hot-list">
+        <li class="hot-item">
+          <span class="hot-item__rank top">1</span>
+          <div class="hot-item__info">
+            <p class="hot-item__name">ミルミア</p>
+            <p class="hot-item__category">ヨガ・瞑想・歌声ボウル</p>
+          </div>
+        </li>
+        <li class="hot-item">
+          <span class="hot-item__rank top">4</span>
+          <div class="hot-item__info">
+            <p class="hot-item__name">ヨガ ゴドゥン</p>
+            <p class="hot-item__category">ヨガ・瞑想</p>
+          </div>
+        </li>
+        <li class="hot-item">
+          <span class="hot-item__rank top">2</span>
+          <div class="hot-item__info">
+            <p class="hot-item__name">ヨガプロジェクト 信砂</p>
+            <p class="hot-item__category">ヨガ</p>
+          </div>
+        </li>
+        <li class="hot-item">
+          <span class="hot-item__rank top">5</span>
+          <div class="hot-item__info">
+            <p class="hot-item__name">リ・バレエ</p>
+            <p class="hot-item__category">バレエ</p>
+          </div>
+        </li>
+        <li class="hot-item">
+          <span class="hot-item__rank top">3</span>
+          <div class="hot-item__info">
+            <p class="hot-item__name">ヨガ ノイルボ</p>
+            <p class="hot-item__category">ヨガ</p>
+          </div>
+        </li>
+        <li class="hot-item">
+          <span class="hot-item__rank top">6</span>
+          <div class="hot-item__info">
+            <p class="hot-item__name">アートマスッディ</p>
+            <p class="hot-item__category">ヨガ・歌声ボウル</p>
+          </div>
+        </li>
+        <li class="hot-item">
+          <span class="hot-item__rank">7</span>
+          <div class="hot-item__info">
+            <p class="hot-item__name">ゼン ピラティス</p>
+            <p class="hot-item__category">ピラティス</p>
+          </div>
+        </li>
+        <li class="hot-item">
+          <span class="hot-item__rank">8</span>
+          <div class="hot-item__info">
+            <p class="hot-item__name">クロスフィット 代々木</p>
+            <p class="hot-item__category">クロスフィット</p>
+          </div>
+        </li>
+        <li class="hot-item">
+          <span class="hot-item__rank">9</span>
+          <div class="hot-item__info">
+            <p class="hot-item__name">バレエフィット 表参道</p>
+            <p class="hot-item__category">バレエ・フィットネス</p>
+          </div>
+        </li>
+        <li class="hot-item">
+          <span class="hot-item__rank">10</span>
+          <div class="hot-item__info">
+            <p class="hot-item__name">ナチュラルヨガ 自由が丘</p>
+            <p class="hot-item__category">ヨガ</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         HIGH RATING REVIEWS
+    ══════════════════════════════════════════ -->
+    <section class="section" aria-labelledby="review-title">
+      <div class="section__head">
+        <div class="section__titles">
+          <h2 class="section__title" id="review-title">高評価レビュー</h2>
+          <p class="section__sub">みんなの感想をチェックしよう</p>
+        </div>
+        <a class="section__view-all" href="#">
+          もっと見る
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+
+      <div class="reviews-wrap">
+        <div class="reviews-track">
+
+          <div class="review-card">
+            <img class="review-card__img" src="https://picsum.photos/seed/rev1/200/240" alt="スタジオの様子" loading="lazy" />
+            <div class="review-card__body">
+              <p class="review-card__quote">「先生がとても親切で、授業中も楽しく過ごせました。初めてのヨガでも安心して参加できました。」</p>
+              <p class="review-card__studio">サンフラワーヨガ 渋谷</p>
+              <div class="review-card__stars">★★★★★</div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <img class="review-card__img" src="https://picsum.photos/seed/rev2/200/240" alt="ピラティスの様子" loading="lazy" />
+            <div class="review-card__body">
+              <p class="review-card__quote">「体が見違えるように変わりました。丁寧な指導で姿勢も改善し、毎回が楽しみです。」</p>
+              <p class="review-card__studio">ピラティーク 原宿</p>
+              <div class="review-card__stars">★★★★★</div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <img class="review-card__img" src="https://picsum.photos/seed/rev3/200/240" alt="バレエの様子" loading="lazy" />
+            <div class="review-card__body">
+              <p class="review-card__quote">「今日も丁寧に指導してもらえて感謝しています。バレエを通じて自信がつきました。」</p>
+              <p class="review-card__studio">バレエフィット 川崎</p>
+              <div class="review-card__stars">★★★★★</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <p class="reviews-pager">1 / 3</p>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         NEW STUDIOS
+    ══════════════════════════════════════════ -->
+    <section class="section" aria-labelledby="new-title">
+      <div class="section__head">
+        <div class="section__titles">
+          <h2 class="section__title" id="new-title">新着スタジオ</h2>
+          <p class="section__sub">定期更新！新しいスタジオを発見しよう</p>
+        </div>
+        <a class="section__view-all" href="#">
+          もっと見る
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+
+      <div class="h-scroll">
+
+        <article class="studio-card">
+          <div class="studio-card__img-wrap">
+            <img src="https://picsum.photos/seed/new1-jp/400/280" alt="HIGH MOVE PT" loading="lazy" />
+          </div>
+          <div class="studio-card__body">
+            <p class="studio-card__category">グループトレーニング</p>
+            <p class="studio-card__name">HIGH MOVE PT</p>
+            <p class="studio-card__location">品川区・東京</p>
+            <p class="studio-card__desc">機能的グループトレーニングで根本的に体を変えるセンター。</p>
+          </div>
+        </article>
+
+        <article class="studio-card">
+          <div class="studio-card__img-wrap">
+            <img src="https://picsum.photos/seed/new2-jp/400/280" alt="クロスフィットラテル" loading="lazy" />
+          </div>
+          <div class="studio-card__body">
+            <p class="studio-card__category">ハイロックス・クロスフィット</p>
+            <p class="studio-card__name">クロスフィットラテル</p>
+            <p class="studio-card__location">新宿区・東京</p>
+            <p class="studio-card__desc">🏅「現役ドクター」ヘッドコーチが旅するジム。科学的アプローチ。</p>
+          </div>
+        </article>
+
+        <article class="studio-card">
+          <div class="studio-card__img-wrap">
+            <img src="https://picsum.photos/seed/new3-jp/400/280" alt="クロスフィットSNAIL" loading="lazy" />
+          </div>
+          <div class="studio-card__body">
+            <p class="studio-card__category">クロスフィット・グループ</p>
+            <p class="studio-card__name">クロスフィット SNAIL</p>
+            <p class="studio-card__location">横浜市・神奈川</p>
+            <p class="studio-card__desc">誰でも気軽に楽しくトレーニングを維持できる本格ジム。</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         SPECIAL OFFERS
+    ══════════════════════════════════════════ -->
+    <section class="section" aria-labelledby="offer-title">
+      <div class="section__head">
+        <div class="section__titles">
+          <h2 class="section__title" id="offer-title">スペシャルオファー</h2>
+          <p class="section__sub">割引イベント実施中のスペースをチェック</p>
+        </div>
+        <a class="section__view-all" href="#">
+          もっと見る
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+
+      <div class="h-scroll">
+
+        <article class="studio-card">
+          <div class="studio-card__img-wrap">
+            <img src="https://picsum.photos/seed/offer1-jp/400/280" alt="ダーンヨガ" loading="lazy" />
+            <span class="studio-card__discount-badge">初回¥1,500 OFF</span>
+          </div>
+          <div class="studio-card__body">
+            <p class="studio-card__category">ヨガ</p>
+            <p class="studio-card__name">ダーンヨガ 渋谷</p>
+            <div class="studio-card__stars">
+              <span class="studio-card__star-icon">★</span>
+              <span class="studio-card__rating">5.0</span>
+            </div>
+            <p class="studio-card__location">渋谷区・東京</p>
+          </div>
+        </article>
+
+        <article class="studio-card">
+          <div class="studio-card__img-wrap">
+            <img src="https://picsum.photos/seed/offer2-jp/400/280" alt="ピラティスアトリエ" loading="lazy" />
+            <span class="studio-card__discount-badge">初回¥1,200 OFF</span>
+          </div>
+          <div class="studio-card__body">
+            <p class="studio-card__category">ピラティス</p>
+            <p class="studio-card__name">ピラティスアトリエ 目黒</p>
+            <div class="studio-card__stars">
+              <span class="studio-card__star-icon">★</span>
+              <span class="studio-card__rating">5.0</span>
+            </div>
+            <p class="studio-card__location">目黒区・東京</p>
+          </div>
+        </article>
+
+        <article class="studio-card">
+          <div class="studio-card__img-wrap">
+            <img src="https://picsum.photos/seed/offer3-jp/400/280" alt="ヨガブリス＆ピラティス" loading="lazy" />
+            <span class="studio-card__discount-badge">初回¥500 OFF</span>
+          </div>
+          <div class="studio-card__body">
+            <p class="studio-card__category">ピラティス・ヨガ・フライングヨガ</p>
+            <p class="studio-card__name">ヨガブリス＆ピラティス</p>
+            <div class="studio-card__stars">
+              <span class="studio-card__star-icon">★</span>
+              <span class="studio-card__rating">4.9</span>
+            </div>
+            <p class="studio-card__location">目黒区・東京</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         WELLNESS MAGAZINE
+    ══════════════════════════════════════════ -->
+    <section class="section" aria-labelledby="mag-title">
+      <div class="section__head">
+        <div class="section__titles">
+          <h2 class="section__title" id="mag-title">ウェルネスマガジン</h2>
+          <p class="section__sub">ウェルネスライフをもっと豊かに</p>
+        </div>
+        <a class="section__view-all" href="#">
+          もっと見る
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+
+      <div class="h-scroll">
+
+        <article class="mag-card">
+          <img class="mag-card__img" src="https://picsum.photos/seed/mag1-jp/340/240" alt="ヨガで心を整える" loading="lazy" />
+          <div class="mag-card__overlay">
+            <p class="mag-card__title">均衡、試行</p>
+            <p class="mag-card__source">私のヨガマガジン vol.3</p>
+          </div>
+        </article>
+
+        <article class="mag-card">
+          <img class="mag-card__img" src="https://picsum.photos/seed/mag2-jp/340/240" alt="鎌倉のヨガ旅" loading="lazy" />
+          <div class="mag-card__overlay">
+            <p class="mag-card__title">鎌倉でアシュタンガヨガまで</p>
+            <p class="mag-card__source">AAS 日記 ✦</p>
+          </div>
+        </article>
+
+        <article class="mag-card">
+          <img class="mag-card__img" src="https://picsum.photos/seed/mag3-jp/340/240" alt="人生はバランス" loading="lazy" />
+          <div class="mag-card__overlay">
+            <p class="mag-card__title">Life is all about Balance</p>
+            <p class="mag-card__source">私のヨガマガジン vol.4</p>
+          </div>
+        </article>
+
+        <article class="mag-card">
+          <img class="mag-card__img" src="https://picsum.photos/seed/mag4-jp/340/240" alt="ピラティスの効果" loading="lazy" />
+          <div class="mag-card__overlay">
+            <p class="mag-card__title">ピラティスが変えた私の姿勢</p>
+            <p class="mag-card__source">ウェルネスジャーナル</p>
+          </div>
+        </article>
+
+        <article class="mag-card">
+          <img class="mag-card__img" src="https://picsum.photos/seed/mag5-jp/340/240" alt="朝ヨガの習慣" loading="lazy" />
+          <div class="mag-card__overlay">
+            <p class="mag-card__title">朝ヨガで一日をスタートしよう</p>
+            <p class="mag-card__source">Morning Wellness</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         PARTNER CTA BANNER
+    ══════════════════════════════════════════ -->
+    <section class="section section--no-border" aria-labelledby="partner-title">
+      <a class="partner-banner" href="#" aria-label="パートナー登録">
+        <div class="partner-banner__text">
+          <p class="partner-banner__label">obud Partners</p>
+          <p class="partner-banner__title" id="partner-title">新しいお客様と<br>今すぐ出会いましょう</p>
+          <p class="partner-banner__sub">手数料なし、ウェルネス会員 30,000名+</p>
+        </div>
+        <img class="partner-banner__img" src="https://picsum.photos/seed/partner-jp/180/180" alt="ウェルネス" loading="lazy" />
+      </a>
+    </section>
+
+  </main>
+
+  <!-- ══════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer__links">
+      <div>
+        <a class="footer__link" href="#">
+          カスタマーサポート
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+        <p class="footer__hours">受付時間：平日 午前9時〜午後6時</p>
+      </div>
+      <div>
+        <a class="footer__link" href="#">
+          パートナーシップのお問い合わせ
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+      <div>
+        <span class="footer__link" style="cursor:default;">
+          ビジネスお問い合わせ
+        </span>
+        <p class="footer__hours">mkt@obud.co</p>
+      </div>
+    </div>
+
+    <p class="footer__biz">
+      obud 株式会社 ｜ 代表取締役 田中 一郎 ｜ 登録番号 145-87-XXXXX<br>
+      電話番号 0120-XXX-XXX ｜ 通信販売業者登録 2025-東京-XXXX<br>
+      〒100-0001 東京都千代田区XXX 1丁目 1番 1号 OBUDビル
+    </p>
+
+    <div class="footer__policy">
+      <a href="#">利用規約</a>
+      <a href="#">プライバシーポリシー</a>
+    </div>
+
+    <p class="footer__disclaimer">
+      obud 株式会社は通信販売の当事者ではなく、通信販売の媒介者です。パートナーが提供するサービスについては各パートナーが責任を負います。
+    </p>
+  </footer>
+
+  <!-- ══════════════════════════════════════════
+       BOTTOM NAVIGATION
+  ══════════════════════════════════════════ -->
+  <nav class="bottom-nav" aria-label="メインナビゲーション">
+    <button class="bottom-nav__item active" aria-label="ホーム">
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+      </svg>
+      <span>ホーム</span>
+    </button>
+    <button class="bottom-nav__item" aria-label="マップ">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+        <circle cx="12" cy="10" r="3"/>
+      </svg>
+      <span>マップ</span>
+    </button>
+    <button class="bottom-nav__item" aria-label="お気に入り">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+      </svg>
+      <span>お気に入り</span>
+    </button>
+    <button class="bottom-nav__item" aria-label="予約">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+        <line x1="16" y1="2" x2="16" y2="6"/>
+        <line x1="8" y1="2" x2="8" y2="6"/>
+        <line x1="3" y1="10" x2="21" y2="10"/>
+      </svg>
+      <span>予約</span>
+    </button>
+    <button class="bottom-nav__item" aria-label="マイページ">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+        <circle cx="12" cy="7" r="4"/>
+      </svg>
+      <span>マイページ</span>
+    </button>
+  </nav>
+
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
